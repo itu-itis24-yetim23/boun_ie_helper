@@ -1,4 +1,178 @@
 {
+  "CHEM101.01": {
+    "code": "CHEM 101.01",
+    "name": "GENERAL CHEMISTRY I",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "JESMI ÇAVUŞOĞLU",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      1,
+      2,
+      5,
+      6,
+      5,
+      6,
+      5,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "CHEM102.01": {
+    "code": "CHEM 102.01",
+    "name": "GENERAL CHEMISTRY II",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "FİLİZ EMLİK",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W",
+      "W",
+      "W"
+    ],
+    "hours": [
+      3,
+      4,
+      3,
+      4,
+      3,
+      4,
+      5,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "CHEM105.01": {
+    "code": "CHEM 105.01",
+    "name": "FUNDAMENTALS OF CHEMISTRY",
+    "credits": 4,
+    "ects": 6,
+    "instructor": "JESMI ÇAVUŞOĞLU",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th",
+      "Th",
+      "Th",
+      "Th",
+      "T"
+    ],
+    "hours": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      3,
+      4,
+      1,
+      2,
+      3,
+      4,
+      7,
+      8,
+      9
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "CHEM106.01": {
+    "code": "CHEM 106.01",
+    "name": "GENERAL CHEMISTRY LABORATORY",
+    "credits": 2,
+    "ects": 4,
+    "instructor": "FİLİZ EMLİK",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "T",
+      "T"
+    ],
+    "hours": [
+      5,
+      6,
+      7,
+      8,
+      5,
+      6,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
   "DSAI301.01": {
     "code": "DSAI 301.01",
     "name": "INTRODUCTION TO PROGRAMMING WITH PYTHON",
@@ -29,6 +203,96 @@
       2,
       3,
       4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "EC203.01": {
+    "code": "EC 203.01",
+    "name": "MICROECONOMICS I",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "EMİNE TAŞÇI",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      1,
+      2,
+      3,
+      4,
+      3,
+      4,
+      3,
+      4,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "EC203.02": {
+    "code": "EC 203.02",
+    "name": "MICROECONOMICS I",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "EMİNE TAŞÇI",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      5,
+      6,
+      7,
+      8,
+      6,
+      7,
+      6,
+      7,
+      6,
+      7
     ],
     "rooms": [
       "",
@@ -110,6 +374,1989 @@
     ],
     "semester": "2026/2027-3"
   },
+  "FA327.01": {
+    "code": "FA 327.01",
+    "name": "MUSIC:THEORY AND APPRECIATION",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "BURÇİN BAHADIR GÜNER",
+    "sessionType": "lecture",
+    "days": [
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      5,
+      6,
+      7,
+      5,
+      6,
+      7
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "FA331.01": {
+    "code": "FA 331.01",
+    "name": "MUSIC IN TURKEY",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "KADİR DEMİREL",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      3
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "FA49N.01": {
+    "code": "FA 49N.01",
+    "name": "SPECIAL TOPICS:TURKISH ISLAMIC MUSIC",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "AHMET ATMACA",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      3
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "FA49W.01": {
+    "code": "FA 49W.01",
+    "name": "SPECIAL TOPICS: MUSIC PRODUCTION TECHNIQUES",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "KADİR DEMİREL",
+    "sessionType": "lecture",
+    "days": [
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PA211.01": {
+    "code": "PA 211.01",
+    "name": "PAINTING",
+    "credits": 2,
+    "ects": 4,
+    "instructor": "MUTLU M.ERBAY",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "T",
+      "T",
+      "T",
+      "T",
+      "T",
+      "T"
+    ],
+    "hours": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PA213.01": {
+    "code": "PA 213.01",
+    "name": "PAINTING",
+    "credits": 2,
+    "ects": 4,
+    "instructor": "MUTLU M.ERBAY",
+    "sessionType": "lecture",
+    "days": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+    ],
+    "hours": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PA326.01": {
+    "code": "PA 326.01",
+    "name": "SCULPTURE",
+    "credits": 2,
+    "ects": 4,
+    "instructor": "NİLGÜN BİLGE",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "T",
+      "T",
+      "F",
+      "F",
+      "F",
+      "F"
+    ],
+    "hours": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PA426.01": {
+    "code": "PA 426.01",
+    "name": "SCULPTURE",
+    "credits": 2,
+    "ects": 4,
+    "instructor": "NİLGÜN BİLGE",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "T",
+      "T",
+      "F",
+      "F",
+      "F",
+      "F"
+    ],
+    "hours": [
+      5,
+      6,
+      7,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "FLED224.01": {
+    "code": "FLED 224.01",
+    "name": "SECOND LANGUAGE TEACHING METHODS",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "SUMRU AKCAN",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "HIST49S.01": {
+    "code": "HIST 49S.01",
+    "name": "SPECIAL TOPICS SOVIET&POST-SOVIET HISTORY IN TEXT&POPULAR CULTURE",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [],
+    "hours": [],
+    "rooms": [],
+    "semester": "2026/2027-3"
+  },
+  "LAW101.01": {
+    "code": "LAW 101.01",
+    "name": "INTRODUCTION TO LAW",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "CİHAT BÖRKLÜCE",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      7,
+      8,
+      3,
+      4,
+      5,
+      7,
+      8,
+      3,
+      4,
+      5
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "LAW101.02": {
+    "code": "LAW 101.02",
+    "name": "INTRODUCTION TO LAW",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "ÖMER ERKUT BULUT",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      3,
+      4,
+      5,
+      7,
+      8,
+      3,
+      4,
+      5,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "LAW239.01": {
+    "code": "LAW 239.01",
+    "name": "THE LAW OF INTERNATIONAL ORGANISATIONS",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      3,
+      4,
+      5,
+      2,
+      3,
+      4,
+      5,
+      3,
+      4,
+      5
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "LAW405.01": {
+    "code": "LAW 405.01",
+    "name": "PRIVATE INTERNATIONAL LAW",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "ÖMER ERKUT BULUT",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      7,
+      8,
+      3,
+      4,
+      5,
+      7,
+      8,
+      3,
+      4,
+      5
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "LING324.01": {
+    "code": "LING 324.01",
+    "name": "HISTORICAL LINGUISTICS",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [],
+    "hours": [],
+    "rooms": [],
+    "semester": "2026/2027-3"
+  },
+  "LING341.01": {
+    "code": "LING 341.01",
+    "name": "SOCIOLINGUISTICS",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [],
+    "hours": [],
+    "rooms": [],
+    "semester": "2026/2027-3"
+  },
+  "LING49D.01": {
+    "code": "LING 49D.01",
+    "name": "SPECIAL TOPICS: COMPUTATIONAL DIALECTOLOGY&DIALECTOMETRY",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [],
+    "hours": [],
+    "rooms": [],
+    "semester": "2026/2027-3"
+  },
+  "MATH101.01": {
+    "code": "MATH 101.01",
+    "name": "CALCULUS I",
+    "credits": 4,
+    "ects": 6,
+    "instructor": "OLCAY COŞKUN",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      1,
+      2,
+      7,
+      1,
+      2,
+      7,
+      1,
+      2,
+      7,
+      1,
+      2,
+      7
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "MATH101.02": {
+    "code": "MATH 101.02",
+    "name": "CALCULUS I",
+    "credits": 4,
+    "ects": 6,
+    "instructor": "OLCAY COŞKUN",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      3,
+      4,
+      8,
+      3,
+      4,
+      8,
+      3,
+      4,
+      8,
+      3,
+      4,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "MATH102.01": {
+    "code": "MATH 102.01",
+    "name": "CALCULUS II",
+    "credits": 4,
+    "ects": 6,
+    "instructor": "FATİH ECEVİT",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      3,
+      4,
+      9,
+      10,
+      3,
+      4,
+      3,
+      4,
+      9,
+      10,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "MATH102.02": {
+    "code": "MATH 102.02",
+    "name": "CALCULUS II",
+    "credits": 4,
+    "ects": 6,
+    "instructor": "FATİH ECEVİT",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      5,
+      6,
+      5,
+      6,
+      9,
+      10,
+      5,
+      6,
+      5,
+      6,
+      9,
+      10
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "MATH352.01": {
+    "code": "MATH 352.01",
+    "name": "PARTIAL DIFFERENTIAL EQUATIONS",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "FATİH ECEVİT",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W",
+      "F",
+      "F",
+      "F",
+      "F"
+    ],
+    "hours": [
+      7,
+      8,
+      7,
+      8,
+      7,
+      8,
+      1,
+      2,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "SCED240.01": {
+    "code": "SCED 240.01",
+    "name": "SCIENCE,TECHNOLOGY AND SOCIETY",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "ÖZDEN ŞENGÜL",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W"
+    ],
+    "hours": [
+      5,
+      6,
+      5,
+      6,
+      5,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "SCED240.02": {
+    "code": "SCED 240.02",
+    "name": "SCIENCE,TECHNOLOGY AND SOCIETY",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "ÖZDEN ŞENGÜL",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W"
+    ],
+    "hours": [
+      7,
+      8,
+      7,
+      8,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "SCED282.01": {
+    "code": "SCED 282.01",
+    "name": "PRINCIPLES AND METHODS OF INSTRUCTION IN MATHEMATICS AND SCIENCE",
+    "credits": 3,
+    "ects": 8,
+    "instructor": "DEVRİM GÜVEN",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "SCED330.01": {
+    "code": "SCED 330.01",
+    "name": "TEACHING THINKING",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "KEMAL AKOĞLU",
+    "sessionType": "lecture",
+    "days": [
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      4,
+      5,
+      6,
+      4,
+      5,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "SCED370.01": {
+    "code": "SCED 370.01",
+    "name": "MEASUREMENT AND ASSESSMENT IN MATHEMATICS AND SCIENCE EDUCATION",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "FATMA ASLAN TUTAK",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "T",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      7,
+      8,
+      9,
+      7,
+      8,
+      9
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "SCED371.01": {
+    "code": "SCED 371.01",
+    "name": "TEACHING METHODS IN MATHEMATICS",
+    "credits": 3,
+    "ects": 8,
+    "instructor": "MUHAMMET ARICAN",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      2,
+      3,
+      2,
+      3,
+      2,
+      3
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "SCED48T.01": {
+    "code": "SCED 48T.01",
+    "name": "SP.TP.ETHICS IN SCIENCE EDUCATION",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "OSMAN AKŞİT",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "W"
+    ],
+    "hours": [
+      2,
+      3,
+      4,
+      2,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "SCED540.01": {
+    "code": "SCED 540.01",
+    "name": "IMPROVEMENT OF MENTAL SKILLS IN SCI.EDUCATION",
+    "credits": 3,
+    "ects": 7,
+    "instructor": "KEMAL AKOĞLU",
+    "sessionType": "lecture",
+    "days": [
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      7,
+      8,
+      9,
+      7,
+      8,
+      9
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "ME303.01": {
+    "code": "ME 303.01",
+    "name": "COMPUTER APPLICATIONS IN MECHANICAL ENG",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "ALİ ECDER",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      3,
+      4,
+      2,
+      3,
+      4,
+      2,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PHIL111.01": {
+    "code": "PHIL 111.01",
+    "name": "INTRODUCTION TO ANCIENT & MEDIEVAL PHILOSOPHY",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "Th",
+      "Th",
+      "F",
+      "F"
+    ],
+    "hours": [
+      7,
+      8,
+      7,
+      8,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PHIL112.01": {
+    "code": "PHIL 112.01",
+    "name": "INTRODUCTION TO MODERN PHILOSOPHY",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PHIL131.01": {
+    "code": "PHIL 131.01",
+    "name": "LOGIC I",
+    "credits": 4,
+    "ects": 8,
+    "instructor": "ANDREW THOMAS FYFE",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "W",
+      "W"
+    ],
+    "hours": [
+      3,
+      4,
+      5,
+      3,
+      4,
+      5,
+      3,
+      4,
+      5,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PHIL461.01": {
+    "code": "PHIL 461.01",
+    "name": "AESTHETICS",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W"
+    ],
+    "hours": [
+      7,
+      8,
+      7,
+      8,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PHIL48X.01": {
+    "code": "PHIL 48X.01",
+    "name": "SPECIAL TOPICS ANCIENT SKEPTICISM",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W"
+    ],
+    "hours": [
+      5,
+      6,
+      5,
+      6,
+      5,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PHIL49B.01": {
+    "code": "PHIL 49B.01",
+    "name": "SPECIAL TOPICS POLITICS: LANGUAGE, TRUTH, POWER- HANNAH ARENDT AND PLATO'S GORGIAS",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "F",
+      "F"
+    ],
+    "hours": [
+      3,
+      4,
+      3,
+      4,
+      2,
+      3
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PHIL49D.01": {
+    "code": "PHIL 49D.01",
+    "name": "SPECIAL TOPICS SARTRE'S PHILOSOPHY OF FREEDOM",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "Th",
+      "Th",
+      "F",
+      "F"
+    ],
+    "hours": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PHYS102.01": {
+    "code": "PHYS 102.01",
+    "name": "PHYSICS II",
+    "credits": 4,
+    "ects": 8,
+    "instructor": "ÖZHAN ÖZATAY",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "Th",
+      "Th",
+      "F",
+      "F",
+      "F",
+      "F"
+    ],
+    "hours": [
+      1,
+      2,
+      5,
+      6,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PHYS102.02": {
+    "code": "PHYS 102.02",
+    "name": "PHYSICS II",
+    "credits": 4,
+    "ects": 8,
+    "instructor": "ÖZHAN ÖZATAY",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "T",
+      "T",
+      "Th",
+      "Th",
+      "Th",
+      "Th",
+      "F",
+      "F"
+    ],
+    "hours": [
+      3,
+      4,
+      3,
+      4,
+      5,
+      6,
+      3,
+      4,
+      5,
+      6,
+      5,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PHYS201.01": {
+    "code": "PHYS 201.01",
+    "name": "PHYSICS III",
+    "credits": 4,
+    "ects": 6,
+    "instructor": "HAKAN ERKOL",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      1,
+      2,
+      1,
+      2,
+      5,
+      6,
+      1,
+      2,
+      5,
+      6,
+      1,
+      2
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PHYS201.02": {
+    "code": "PHYS 201.02",
+    "name": "PHYSICS III",
+    "credits": 4,
+    "ects": 6,
+    "instructor": "HAKAN ERKOL",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th",
+      "Th",
+      "F",
+      "F"
+    ],
+    "hours": [
+      3,
+      4,
+      3,
+      4,
+      3,
+      4,
+      3,
+      4,
+      5,
+      6,
+      1,
+      2
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PHYS201.03": {
+    "code": "PHYS 201.03",
+    "name": "PHYSICS III",
+    "credits": 4,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "F",
+      "F",
+      "F",
+      "F"
+    ],
+    "hours": [
+      1,
+      2,
+      3,
+      4,
+      3,
+      4,
+      3,
+      4,
+      1,
+      2,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PHYS201.04": {
+    "code": "PHYS 201.04",
+    "name": "PHYSICS III",
+    "credits": 4,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "W",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th",
+      "Th",
+      "F",
+      "F"
+    ],
+    "hours": [
+      5,
+      6,
+      5,
+      6,
+      7,
+      8,
+      5,
+      6,
+      7,
+      8,
+      5,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PHYS201.05": {
+    "code": "PHYS 201.05",
+    "name": "PHYSICS III",
+    "credits": 4,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      1,
+      2,
+      3,
+      4,
+      1,
+      2,
+      3,
+      4,
+      1,
+      2,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PHYS202.01": {
+    "code": "PHYS 202.01",
+    "name": "PHYSICS IV",
+    "credits": 4,
+    "ects": 6,
+    "instructor": "İBRAHİM SEMİZ",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "F",
+      "F"
+    ],
+    "hours": [
+      1,
+      2,
+      5,
+      6,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PHYS202.02": {
+    "code": "PHYS 202.02",
+    "name": "PHYSICS IV",
+    "credits": 4,
+    "ects": 6,
+    "instructor": "İBRAHİM SEMİZ",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      3,
+      4,
+      3,
+      4,
+      3,
+      4,
+      5,
+      6,
+      3,
+      4,
+      5,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PHYS221.01": {
+    "code": "PHYS 221.01",
+    "name": "THERMAL PROPERTIES OF MATTER",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th",
+      "Th",
+      "F",
+      "F"
+    ],
+    "hours": [
+      5,
+      6,
+      5,
+      6,
+      1,
+      2,
+      5,
+      6,
+      1,
+      2
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PHYS301.01": {
+    "code": "PHYS 301.01",
+    "name": "CLASSICAL MECHANICS I",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "F",
+      "F",
+      "F",
+      "F"
+    ],
+    "hours": [
+      7,
+      8,
+      7,
+      8,
+      7,
+      8,
+      3,
+      4,
+      5,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PHYS302.01": {
+    "code": "PHYS 302.01",
+    "name": "CLASSICAL MECHANICS II",
+    "credits": 3,
+    "ects": 3,
+    "instructor": "OSMAN TEOMAN TURGUT",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "W",
+      "W"
+    ],
+    "hours": [
+      5,
+      6,
+      1,
+      2,
+      5,
+      6,
+      3,
+      4,
+      5,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PHYS325.01": {
+    "code": "PHYS 325.01",
+    "name": "MATHEMATICAL METHODS OF PHYSICS I",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "F",
+      "F"
+    ],
+    "hours": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
   "POLS348.01": {
     "code": "POLS 348.01",
     "name": "PROBLEMS & ISSUES IN TURKISH POLITICS",
@@ -134,6 +2381,1434 @@
       7
     ],
     "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PSY101.01": {
+    "code": "PSY 101.01",
+    "name": "INTRODUCTION TO PSYCHOLOGY",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "T",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      5,
+      6,
+      7,
+      5,
+      6,
+      7
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "AE101.01": {
+    "code": "AE 101.01",
+    "name": "ENGLISH FOR ACADEMIC PURPOSES I",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "İNCİ AYTAÇOĞLU",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      3,
+      4,
+      3,
+      4,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "AE101.02": {
+    "code": "AE 101.02",
+    "name": "ENGLISH FOR ACADEMIC PURPOSES I",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "İNCİ AYTAÇOĞLU",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      6,
+      7,
+      6,
+      7,
+      6,
+      7
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "ARB101.01": {
+    "code": "ARB 101.01",
+    "name": "ELEMENTARY ARABIC I",
+    "credits": 3,
+    "ects": 7,
+    "instructor": "ASUMAN EMİN",
+    "sessionType": "lecture",
+    "days": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th",
+      "Th",
+      "F",
+      "F",
+      "F",
+      "F"
+    ],
+    "hours": [
+      3,
+      4,
+      5,
+      6,
+      3,
+      4,
+      5,
+      6,
+      6,
+      7,
+      8,
+      9
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "ARB102.01": {
+    "code": "ARB 102.01",
+    "name": "ELEMENTARY ARABIC II",
+    "credits": 3,
+    "ects": 7,
+    "instructor": "ASUMAN EMİN",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      3,
+      4,
+      5,
+      6,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      8,
+      9
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "FR101.01": {
+    "code": "FR 101.01",
+    "name": "ELEMENTARY FRENCH I",
+    "credits": 3,
+    "ects": 7,
+    "instructor": "PINAR MAYTALMAN",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "F",
+      "F"
+    ],
+    "hours": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "FR101.02": {
+    "code": "FR 101.02",
+    "name": "ELEMENTARY FRENCH I",
+    "credits": 3,
+    "ects": 7,
+    "instructor": "MERVE KOCA",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "M",
+      "W",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      3,
+      4,
+      5,
+      6,
+      3,
+      4,
+      5,
+      6,
+      3,
+      4,
+      5,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "FR102.01": {
+    "code": "FR 102.01",
+    "name": "ELEMENTARY FRENCH II",
+    "credits": 3,
+    "ects": 7,
+    "instructor": "PINAR MAYTALMAN",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "F",
+      "F"
+    ],
+    "hours": [
+      4,
+      5,
+      6,
+      4,
+      5,
+      6,
+      3,
+      4,
+      3,
+      4,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "GER101.01": {
+    "code": "GER 101.01",
+    "name": "ELEMENTARY GERMAN I",
+    "credits": 3,
+    "ects": 7,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th",
+      "Th",
+      "F",
+      "F",
+      "F",
+      "F"
+    ],
+    "hours": [
+      1,
+      2,
+      3,
+      4,
+      1,
+      2,
+      3,
+      4,
+      1,
+      2,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "GER102.01": {
+    "code": "GER 102.01",
+    "name": "ELEMENTARY GERMAN II",
+    "credits": 3,
+    "ects": 7,
+    "instructor": "MERAL YILDIRIM",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "F",
+      "F"
+    ],
+    "hours": [
+      1,
+      2,
+      3,
+      4,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "GER201.01": {
+    "code": "GER 201.01",
+    "name": "PRE-INTERMEDIATE GERMAN I",
+    "credits": 3,
+    "ects": 7,
+    "instructor": "MERAL YILDIRIM",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "F",
+      "F"
+    ],
+    "hours": [
+      6,
+      7,
+      8,
+      9,
+      3,
+      4,
+      3,
+      4,
+      3,
+      4,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "GR111.01": {
+    "code": "GR 111.01",
+    "name": "ELEMENTARY ANCIENT GREEK I",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "SERDAR CİHAN GÜLEÇ",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "M",
+      "W",
+      "W",
+      "W",
+      "W"
+    ],
+    "hours": [
+      6,
+      7,
+      8,
+      9,
+      6,
+      7,
+      8,
+      9
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "LAT111.01": {
+    "code": "LAT 111.01",
+    "name": "ELEMENTARY LATIN I",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "SERDAR CİHAN GÜLEÇ",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "T",
+      "T",
+      "Th",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      6,
+      7,
+      8,
+      9,
+      6,
+      7,
+      8,
+      9
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "RUS101.01": {
+    "code": "RUS 101.01",
+    "name": "ELEMENTARY RUSSIAN I",
+    "credits": 3,
+    "ects": 7,
+    "instructor": "GUNDA ANKVAB",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "F",
+      "F"
+    ],
+    "hours": [
+      1,
+      2,
+      3,
+      4,
+      1,
+      2,
+      3,
+      4,
+      3,
+      4,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "RUS201.01": {
+    "code": "RUS 201.01",
+    "name": "PRE-INTERMEDIATE RUSSIAN I",
+    "credits": 3,
+    "ects": 7,
+    "instructor": "GUNDA ANKVAB",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "F",
+      "F"
+    ],
+    "hours": [
+      5,
+      6,
+      7,
+      8,
+      5,
+      6,
+      7,
+      8,
+      6,
+      7,
+      6,
+      7
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "SPA101.01": {
+    "code": "SPA 101.01",
+    "name": "ELEMENTARY SPANISH I",
+    "credits": 3,
+    "ects": 7,
+    "instructor": "NATALIA DEMİRKAPILI",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      2,
+      3,
+      4,
+      5,
+      2,
+      3,
+      4,
+      5,
+      2,
+      3,
+      4,
+      5
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "SOC373.01": {
+    "code": "SOC 373.01",
+    "name": "ISSUES IN SOCIOLOGICAL THEORY",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "T",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      2,
+      3,
+      4,
+      2,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "SOC452.01": {
+    "code": "SOC 452.01",
+    "name": "SEMINAR ON SOCIAL MOVEMENTS",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      5,
+      6,
+      5,
+      6,
+      5,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "SOC478.01": {
+    "code": "SOC 478.01",
+    "name": "SOCIAL MEMORY",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W"
+    ],
+    "hours": [
+      7,
+      8,
+      7,
+      8,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "TK221.01": {
+    "code": "TK 221.01",
+    "name": "TURKISH FOR NATIVE SPEAKERS I",
+    "credits": 2,
+    "ects": 3,
+    "instructor": "KABİL DEMİRKIRAN",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "TK221.02": {
+    "code": "TK 221.02",
+    "name": "TURKISH FOR NATIVE SPEAKERS I",
+    "credits": 2,
+    "ects": 3,
+    "instructor": "KABİL DEMİRKIRAN",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      3,
+      4,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "TK221.03": {
+    "code": "TK 221.03",
+    "name": "TURKISH FOR NATIVE SPEAKERS I",
+    "credits": 2,
+    "ects": 3,
+    "instructor": "KABİL DEMİRKIRAN",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      7,
+      8,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "TK222.01": {
+    "code": "TK 222.01",
+    "name": "TURKISH FOR NATIVE SPEAKERS II",
+    "credits": 2,
+    "ects": 3,
+    "instructor": "HÜLYA BULUT",
+    "sessionType": "lecture",
+    "days": [
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      3,
+      4,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "TK222.02": {
+    "code": "TK 222.02",
+    "name": "TURKISH FOR NATIVE SPEAKERS II",
+    "credits": 2,
+    "ects": 3,
+    "instructor": "HÜLYA BULUT",
+    "sessionType": "lecture",
+    "days": [
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      5,
+      6,
+      5,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "TK222.03": {
+    "code": "TK 222.03",
+    "name": "TURKISH FOR NATIVE SPEAKERS II",
+    "credits": 2,
+    "ects": 3,
+    "instructor": "ESRA DEMİRKOPARAN",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      3,
+      4,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "TK222.04": {
+    "code": "TK 222.04",
+    "name": "TURKISH FOR NATIVE SPEAKERS II",
+    "credits": 2,
+    "ects": 3,
+    "instructor": "ESRA DEMİRKOPARAN",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      5,
+      6,
+      5,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "TK222.05": {
+    "code": "TK 222.05",
+    "name": "TURKISH FOR NATIVE SPEAKERS II",
+    "credits": 2,
+    "ects": 3,
+    "instructor": "ESRA DEMİRKOPARAN",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      7,
+      8,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "TK222.06": {
+    "code": "TK 222.06",
+    "name": "TURKISH FOR NATIVE SPEAKERS II",
+    "credits": 2,
+    "ects": 3,
+    "instructor": "FATMA AKMAN",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "W",
+      "W"
+    ],
+    "hours": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "TK222.07": {
+    "code": "TK 222.07",
+    "name": "TURKISH FOR NATIVE SPEAKERS II",
+    "credits": 2,
+    "ects": 3,
+    "instructor": "FATMA AKMAN",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "W",
+      "W"
+    ],
+    "hours": [
+      3,
+      4,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "TK222.08": {
+    "code": "TK 222.08",
+    "name": "TURKISH FOR NATIVE SPEAKERS II",
+    "credits": 2,
+    "ects": 3,
+    "instructor": "FATMA AKMAN",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "W",
+      "W"
+    ],
+    "hours": [
+      7,
+      8,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "TK222.09": {
+    "code": "TK 222.09",
+    "name": "TURKISH FOR NATIVE SPEAKERS II",
+    "credits": 2,
+    "ects": 3,
+    "instructor": "FATMA AKMAN",
+    "sessionType": "lecture",
+    "days": [
+      "Th",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "TKF111.01": {
+    "code": "TKF 111.01",
+    "name": "ELEMENTARY TURKISH FOR FOREIGNERS I",
+    "credits": 4,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      7,
+      8,
+      7,
+      8,
+      7,
+      8,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "TKF112.01": {
+    "code": "TKF 112.01",
+    "name": "ELEMENTARY TURKISH FOR FOREIGNERS II",
+    "credits": 4,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      9,
+      10,
+      9,
+      10,
+      9,
+      10,
+      9,
+      10
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "TKL101.01": {
+    "code": "TKL 101.01",
+    "name": "OTTOMAN TURKISH I",
+    "credits": 4,
+    "ects": 6,
+    "instructor": "FATMA BÜYÜKKARCI YILMAZ",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      5,
+      6,
+      5,
+      6,
+      5,
+      6,
+      5,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "TKL102.01": {
+    "code": "TKL 102.01",
+    "name": "OTTOMAN TURKISH II",
+    "credits": 4,
+    "ects": 6,
+    "instructor": "FATMA BÜYÜKKARCI YILMAZ",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      7,
+      8,
+      7,
+      8,
+      7,
+      8,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PRED321.01": {
+    "code": "PRED 321.01",
+    "name": "CHILDREN'S LITERATURE",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "MİNE GÖL GÜVEN",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      5,
+      6,
+      5,
+      6,
+      5,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "AL312.01": {
+    "code": "AL 312.01",
+    "name": "SURVEY OF AMERICAN LITERATURE FROM LATE 19 CEN",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "W",
+      "W",
+      "F",
+      "F",
+      "F",
+      "F"
+    ],
+    "hours": [
+      2,
+      3,
+      2,
+      3,
+      2,
+      3,
+      6,
+      7
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "CL499.01": {
+    "code": "CL 499.01",
+    "name": "SP.TOP.:SHAKESPEARE IN ADAPTATION",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "NAGİHAN HALİLOĞLU",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "T",
+      "T",
+      "Th",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      2,
+      3,
+      4,
+      5,
+      2,
+      3,
+      4,
+      5
+    ],
+    "rooms": [
+      "",
+      "",
       "",
       "",
       "",
