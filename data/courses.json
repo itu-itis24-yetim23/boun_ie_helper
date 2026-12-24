@@ -218,6 +218,96 @@
     ],
     "semester": "2026/2027-3"
   },
+  "EC101.01": {
+    "code": "EC 101.01",
+    "name": "PRINCIPLES OF MICROECONOMICS",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "GÜZİN GÜLSÜN AKIN",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      1,
+      2,
+      3,
+      4,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "EC101.02": {
+    "code": "EC 101.02",
+    "name": "PRINCIPLES OF MICROECONOMICS",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "GÜZİN GÜLSÜN AKIN",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      5,
+      6,
+      7,
+      8,
+      3,
+      4,
+      3,
+      4,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
   "EC203.01": {
     "code": "EC 203.01",
     "name": "MICROECONOMICS I",
@@ -584,6 +674,45 @@
     ],
     "semester": "2026/2027-3"
   },
+  "PA222.01": {
+    "code": "PA 222.01",
+    "name": "CERAMICS II",
+    "credits": 2,
+    "ects": 4,
+    "instructor": "MELİS ARSLAN",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "T",
+      "T",
+      "Th",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      1,
+      2,
+      3,
+      4,
+      1,
+      2,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
   "PA326.01": {
     "code": "PA 326.01",
     "name": "SCULPTURE",
@@ -623,6 +752,45 @@
     ],
     "semester": "2026/2027-3"
   },
+  "PA342.01": {
+    "code": "PA 342.01",
+    "name": "APPLIED ARTS",
+    "credits": 2,
+    "ects": 4,
+    "instructor": "CEYDA OSKAY",
+    "sessionType": "lecture",
+    "days": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      5,
+      6,
+      7,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
   "PA426.01": {
     "code": "PA 426.01",
     "name": "SCULPTURE",
@@ -639,6 +807,240 @@
       "F",
       "F",
       "F"
+    ],
+    "hours": [
+      5,
+      6,
+      7,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PA484.01": {
+    "code": "PA 484.01",
+    "name": "SPECIAL TOPICS IN INTRODUCTION TO DRAWING",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "CEYDA OSKAY",
+    "sessionType": "lecture",
+    "days": [
+      "Th",
+      "Th",
+      "Th",
+      "Th",
+      "F",
+      "F",
+      "F",
+      "F"
+    ],
+    "hours": [
+      5,
+      6,
+      7,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PA48D.01": {
+    "code": "PA 48D.01",
+    "name": "SPECIAL TOPICS APPLIED VOICE I",
+    "credits": 2,
+    "ects": 4,
+    "instructor": "ÖZLEM TUNA",
+    "sessionType": "lecture",
+    "days": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "F",
+      "F",
+      "F",
+      "F"
+    ],
+    "hours": [
+      6,
+      7,
+      8,
+      9,
+      6,
+      7,
+      8,
+      9
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PA49C.01": {
+    "code": "PA 49C.01",
+    "name": "SPECIAL TOPICS PRINTMAKING",
+    "credits": 2,
+    "ects": 4,
+    "instructor": "DORUK UMUT TUKSAL",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "T",
+      "T"
+    ],
+    "hours": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PA49G.01": {
+    "code": "PA 49G.01",
+    "name": "SPECIAL TOPICS GLASS MOLD&PUSION",
+    "credits": 2,
+    "ects": 4,
+    "instructor": "MELİS ARSLAN",
+    "sessionType": "lecture",
+    "days": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      5,
+      6,
+      7,
+      8,
+      5,
+      6,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PA49L.01": {
+    "code": "PA 49L.01",
+    "name": "SPECIAL TOPICS: CERAMICS- WHEEL THROWING",
+    "credits": 2,
+    "ects": 4,
+    "instructor": "METİN ERTÜRK",
+    "sessionType": "lecture",
+    "days": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      5,
+      6,
+      7,
+      8,
+      1,
+      2,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PA49T.01": {
+    "code": "PA 49T.01",
+    "name": "SPECIAL TOPICS: ANIMATION",
+    "credits": 2,
+    "ects": 4,
+    "instructor": "DORUK UMUT TUKSAL",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "T",
+      "T"
     ],
     "hours": [
       5,
@@ -3731,6 +4133,45 @@
       6
     ],
     "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "PRED380.01": {
+    "code": "PRED 380.01",
+    "name": "UNDERSTANDİNG&GUIDING CHILDREN'S BEHAVIOR",
+    "credits": 3,
+    "ects": 4,
+    "instructor": "MİNE GÖL GÜVEN",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      7,
+      8,
+      9,
+      7,
+      8,
+      9,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
       "",
       "",
       "",
