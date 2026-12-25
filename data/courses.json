@@ -3629,6 +3629,138 @@
     ],
     "semester": "2026/2027-3"
   },
+  "SOC48A.01": {
+    "code": "SOC 48A.01",
+    "name": "SPECIAL TOPICS ANTROPOLOGY OF FUTURE, POSSIBILITY AND HOPE",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      3,
+      4,
+      3,
+      4,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "SOC48B.01": {
+    "code": "SOC 48B.01",
+    "name": "SPECIAL TOPICS PUBLIC OPINION RESEARCH",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "T",
+      "T",
+      "W",
+      "W"
+    ],
+    "hours": [
+      5,
+      6,
+      5,
+      6,
+      5,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "SOC48C.01": {
+    "code": "SOC 48C.01",
+    "name": "SPECIAL TOPICS MUSIC SOCIETY AND POLITICS",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "Th",
+      "Th",
+      "Th",
+      "F",
+      "F",
+      "F"
+    ],
+    "hours": [
+      6,
+      7,
+      8,
+      6,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "SOC48D.01": {
+    "code": "SOC 48D.01",
+    "name": "SPECIAL TOPICS FEMINIST POLITICAL GEOGRAPHY",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "W",
+      "W",
+      "F",
+      "F"
+    ],
+    "hours": [
+      3,
+      4,
+      3,
+      4,
+      3,
+      4
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
   "TK221.01": {
     "code": "TK 221.01",
     "name": "TURKISH FOR NATIVE SPEAKERS I",
