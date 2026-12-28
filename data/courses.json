@@ -464,6 +464,90 @@
     ],
     "semester": "2026/2027-3"
   },
+  "FILM370.01": {
+    "code": "FILM 370.01",
+    "name": "SHORT FILM WORKSHOP",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "ALİ MURAT AKSER",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "T",
+      "T",
+      "T",
+      "T"
+    ],
+    "hours": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "FILM436.01": {
+    "code": "FILM 436.01",
+    "name": "CINEMA AND THE GRAPHIC NOVEL",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "MEHMET EMİN ADANALI",
+    "sessionType": "lecture",
+    "days": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+    ],
+    "hours": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
   "FA327.01": {
     "code": "FA 327.01",
     "name": "MUSIC:THEORY AND APPRECIATION",
@@ -1097,6 +1181,39 @@
     ],
     "semester": "2026/2027-3"
   },
+  "ED402.01": {
+    "code": "ED 402.01",
+    "name": "EDUCATION AND GLOBALIZATION",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "MUSTAFA ÖZTÜRK",
+    "sessionType": "lecture",
+    "days": [
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      5,
+      6,
+      7,
+      5,
+      6,
+      7
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
   "HIST49S.01": {
     "code": "HIST 49S.01",
     "name": "SPECIAL TOPICS SOVIET&POST-SOVIET HISTORY IN TEXT&POPULAR CULTURE",
@@ -1656,12 +1773,12 @@
       "Th"
     ],
     "hours": [
-      1,
-      2,
-      1,
-      2,
-      1,
-      2
+      5,
+      6,
+      5,
+      6,
+      5,
+      6
     ],
     "rooms": [
       "",
@@ -1772,6 +1889,39 @@
     ],
     "semester": "2026/2027-3"
   },
+  "SCED48S.01": {
+    "code": "SCED 48S.01",
+    "name": "SP.TP.SCIENCE ON SCREN:VISUAL MEDIA AND SCIENTIFIC LITERACY",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "DEVRİM GÜVEN",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      7,
+      8,
+      7,
+      8,
+      7,
+      8
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
   "SCED48T.01": {
     "code": "SCED 48T.01",
     "name": "SP.TP.ETHICS IN SCIENCE EDUCATION",
@@ -1827,6 +1977,39 @@
       7,
       8,
       9
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "MEDU569.01": {
+    "code": "MEDU 569.01",
+    "name": "MATHEMATICAL MODELING AND APPLICATIONS IN EDUCATION",
+    "credits": 3,
+    "ects": 8,
+    "instructor": "MUHAMMET ARICAN",
+    "sessionType": "lecture",
+    "days": [
+      "T",
+      "T",
+      "W",
+      "W",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      5,
+      6,
+      5,
+      6,
+      5,
+      6
     ],
     "rooms": [
       "",
