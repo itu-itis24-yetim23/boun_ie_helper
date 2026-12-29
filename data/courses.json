@@ -173,6 +173,84 @@
     ],
     "semester": "2026/2027-3"
   },
+  "CET360.01": {
+    "code": "CET 360.01",
+    "name": "INSTRUCTIONAL TECHNOLOGIES & MATERIALS D",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "RIDVAN ATA",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "T",
+      "T"
+    ],
+    "hours": [
+      2,
+      3,
+      4,
+      5,
+      2,
+      3,
+      4,
+      5
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "CET360.02": {
+    "code": "CET 360.02",
+    "name": "INSTRUCTIONAL TECHNOLOGIES & MATERIALS D",
+    "credits": 3,
+    "ects": 5,
+    "instructor": "RIDVAN ATA",
+    "sessionType": "lecture",
+    "days": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "Th",
+      "Th",
+      "Th",
+      "Th"
+    ],
+    "hours": [
+      2,
+      3,
+      4,
+      5,
+      2,
+      3,
+      4,
+      5
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
   "DSAI301.01": {
     "code": "DSAI 301.01",
     "name": "INTRODUCTION TO PROGRAMMING WITH PYTHON",
@@ -533,10 +611,43 @@
     "hours": [
       3,
       4,
-      5,
       6,
       7,
-      8
+      8,
+      9
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "FILM48D.01": {
+    "code": "FILM 48D.01",
+    "name": "SPECIAL TOPICS IN FILM STUDIES: ECOCINEMA",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "MEHMET EMİN ADANALI",
+    "sessionType": "lecture",
+    "days": [
+      "F",
+      "F",
+      "F",
+      "F",
+      "F",
+      "F"
+    ],
+    "hours": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
     ],
     "rooms": [
       "",
@@ -3718,7 +3829,7 @@
     "name": "ISSUES IN SOCIOLOGICAL THEORY",
     "credits": 3,
     "ects": 6,
-    "instructor": "STAFF STAFF",
+    "instructor": "EZGİ GÜNER",
     "sessionType": "lecture",
     "days": [
       "T",
@@ -3751,7 +3862,7 @@
     "name": "SEMINAR ON SOCIAL MOVEMENTS",
     "credits": 3,
     "ects": 6,
-    "instructor": "STAFF STAFF",
+    "instructor": "İREM YILDIRIM",
     "sessionType": "lecture",
     "days": [
       "T",
@@ -3784,7 +3895,7 @@
     "name": "SOCIAL MEMORY",
     "credits": 3,
     "ects": 5,
-    "instructor": "STAFF STAFF",
+    "instructor": "BURCU BUĞU BÜYÜKTAŞ",
     "sessionType": "lecture",
     "days": [
       "M",
@@ -3817,7 +3928,7 @@
     "name": "SPECIAL TOPICS ANTROPOLOGY OF FUTURE, POSSIBILITY AND HOPE",
     "credits": 3,
     "ects": 6,
-    "instructor": "STAFF STAFF",
+    "instructor": "ANNA ZADROZNA",
     "sessionType": "lecture",
     "days": [
       "M",
@@ -3850,7 +3961,7 @@
     "name": "SPECIAL TOPICS PUBLIC OPINION RESEARCH",
     "credits": 3,
     "ects": 6,
-    "instructor": "STAFF STAFF",
+    "instructor": "REMZİYE GÜL ASLAN",
     "sessionType": "lecture",
     "days": [
       "M",
@@ -3883,7 +3994,7 @@
     "name": "SPECIAL TOPICS MUSIC SOCIETY AND POLITICS",
     "credits": 3,
     "ects": 6,
-    "instructor": "STAFF STAFF",
+    "instructor": "OZAN EREN",
     "sessionType": "lecture",
     "days": [
       "Th",
@@ -3916,7 +4027,7 @@
     "name": "SPECIAL TOPICS FEMINIST POLITICAL GEOGRAPHY",
     "credits": 3,
     "ects": 6,
-    "instructor": "STAFF STAFF",
+    "instructor": "BETÜL AYKAÇ",
     "sessionType": "lecture",
     "days": [
       "T",
