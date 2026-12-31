@@ -2282,6 +2282,36 @@
     ],
     "semester": "2026/2027-3"
   },
+  "PHIL314.01": {
+    "code": "PHIL 314.01",
+    "name": "HISTORY OF PHILOSOPHY IV",
+    "credits": 3,
+    "ects": 6,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "W",
+      "W",
+      "F"
+    ],
+    "hours": [
+      1,
+      2,
+      5,
+      6,
+      6
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
   "PHIL461.01": {
     "code": "PHIL 461.01",
     "name": "AESTHETICS",
@@ -3722,9 +3752,60 @@
     ],
     "semester": "2026/2027-3"
   },
-  "RUS201.01": {
-    "code": "RUS 201.01",
-    "name": "PRE-INTERMEDIATE RUSSIAN I",
+  "RUS102.01": {
+    "code": "RUS 102.01",
+    "name": "ELEMENTARY RUSSIAN II",
+    "credits": 3,
+    "ects": 7,
+    "instructor": "STAFF STAFF",
+    "sessionType": "lecture",
+    "days": [
+      "M",
+      "M",
+      "M",
+      "M",
+      "T",
+      "T",
+      "T",
+      "T",
+      "W",
+      "W",
+      "W",
+      "W"
+    ],
+    "hours": [
+      2,
+      3,
+      4,
+      5,
+      2,
+      3,
+      4,
+      5,
+      2,
+      3,
+      4,
+      5
+    ],
+    "rooms": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "semester": "2026/2027-3"
+  },
+  "RUS202.01": {
+    "code": "RUS 202.01",
+    "name": "PRE-INTERMEDIATE RUSSIAN II",
     "credits": 3,
     "ects": 7,
     "instructor": "GUNDA ANKVAB",
